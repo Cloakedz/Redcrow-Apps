@@ -19,23 +19,3 @@
     check(); setInterval(check, 500);
   })();
 
-  // ---------- Blackwall's CRT animation: power off when you minimize, power on when Sothis comes back ----------
-  (() => {
-    const shell = $("shell"); if (!shell) return;
-    const fx = document.createElement("div"); fx.className = "crt-fx"; fx.setAttribute("aria-hidden", "true");
-    shell.append(fx);
-    const calm = () => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; } };
-    let away = false;
-    function crt(kind, then) {
-      if (calm() || document.body.classList.contains("is-mini") || document.body.classList.contains("is-compact")) { if (then) then(); return; }
-      shell.classList.remove("crt-off", "crt-on"); void shell.offsetWidth; shell.classList.add("crt-" + kind);
-      if (kind === "on") setTimeout(() => shell.classList.remove("crt-on"), 560);
-      if (then) setTimeout(then, 480);
-    }
-    const minBtn = $("minBtn");
-    if (minBtn) minBtn.onclick = () => crt("off", () => { away = true; D.minimize(); setTimeout(() => shell.classList.remove("crt-off"), 250); });
-    // back from the taskbar or the tray
-    const back = () => { if (away && !document.hidden) { away = false; crt("on"); } };
-    document.addEventListener("visibilitychange", () => { if (document.hidden) away = true; else back(); });
-    addEventListener("focus", back);
-  })();

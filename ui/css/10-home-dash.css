@@ -106,17 +106,6 @@ body.hd-on #wdNow { display: none !important; }
 /* main window: minimize to the taskbar as usual, but no pin (pin lives in the mini player; the compact sidebar keeps your pin) */
 #pinBtn, #tbMenu [data-k="pinBtn"], .setting:has(#setPin) { display: none !important; }
 
-/* Blackwall's CRT power off (minimize) and power on (coming back), from 19-window-rules.js */
-.crt-fx { position: absolute; inset: 0; z-index: 10000; pointer-events: none; opacity: 0; background: linear-gradient(#ffd0d5, #ff3b4f 40%, #ffd0d5); box-shadow: 0 0 40px 10px rgba(227, 25, 47, .3); }
-.shell.crt-off { animation: sthCrtOff .5s cubic-bezier(.7, 0, .3, 1) forwards; }
-.shell.crt-on { animation: sthCrtOn .5s cubic-bezier(.2, .8, .3, 1) both; }
-.shell.crt-off .crt-fx { animation: sthCrtGlowOff .5s forwards; }
-.shell.crt-on .crt-fx { animation: sthCrtGlowOn .5s forwards; }
-@keyframes sthCrtOff { 0% { transform: none; } 35% { transform: scale(1, .006); } 70% { transform: scale(.02, .006); } 100% { transform: scale(0, 0); opacity: 0; } }
-@keyframes sthCrtOn { 0% { transform: scale(0, .006); opacity: 0; } 30% { transform: scale(1, .006); opacity: 1; } 100% { transform: none; } }
-@keyframes sthCrtGlowOff { 0% { opacity: 0; } 30%, 100% { opacity: 1; } }
-@keyframes sthCrtGlowOn { 0%, 30% { opacity: 1; } 100% { opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .shell.crt-off, .shell.crt-on, .crt-fx { animation: none !important; } }
 
 /* no error message under the library search bar while it retries at start-up */
 #ytlMsg.hd-quiet { display: none !important; }
