@@ -29,7 +29,12 @@ jobs:
           else
             files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- site)
           fi
+          npm install -g wrangler@4 >/dev/null 2>&1
           for f in $files; do
+            case "$f" in
+              *.html) ct="text/html; charset=utf-8" ;; *.css) ct="text/css; charset=utf-8" ;; *.js) ct="text/javascript; charset=utf-8" ;;
+              *.json) ct="application/json" ;; *.png) ct="image/png" ;; *.svg) ct="image/svg+xml" ;; *.woff2) ct="font/woff2" ;; *) ct="text/plain; charset=utf-8" ;;
+            esac
             echo "uploading $f"
-            npx --yes wrangler@3 r2 object put "redcrow-apps/site/$(basename "$f")" --file "$f" --remote
+            wrangler r2 object put "redcrow-apps/site/$(basename "$f")" --file "$f" --content-type "$ct" --remote
           done
