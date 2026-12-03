@@ -1,46 +1,60 @@
-# Sothis
+<p align="center">
+  <img src=".github/redcrow/crow.png" width="300" alt="Redcrow">
+</p>
 
-A gaming companion for Windows: a game library and launcher, YouTube Music player, game stats (Overwatch, Counter-Strike 2, Rainbow Six Siege), Discord call controls and a retro game library with a built-in emulator.
+<h1 align="center">Redcrow</h1>
 
-## Downloads
+<p align="center">Apps for Windows 10 and 11.<br>
+<a href="https://redcrows.app"><b>redcrows.app</b></a></p>
 
-Every app has its own installer on the [latest release](https://github.com/Cloakedz/Sothis/releases/latest):
+## Download
 
-| App | What it is | Download |
+Every app has its own installer:
+
+| App | What it does | Download |
 | --- | --- | --- |
-| **Sothis** | Gaming companion: games, music, stats, Discord | [Sothis-Setup.exe](https://github.com/Cloakedz/Sothis/releases/latest/download/Sothis-Setup.exe) |
-| **Blackwall** | Web browser | [Blackwall-Setup.exe](https://github.com/Cloakedz/Sothis/releases/latest/download/Blackwall-Setup.exe) |
-| **Braindance** | Video editor | [Braindance-Setup.exe](https://github.com/Cloakedz/Sothis/releases/latest/download/Braindance-Setup.exe) |
-| **Afterimage** | Image editor (opens .psd) | [Afterimage-Setup.exe](https://github.com/Cloakedz/Sothis/releases/latest/download/Afterimage-Setup.exe) |
+| **Dusk** | Your gaming command deck. | [Dusk-Setup.exe](https://redcrows.app/dl/Dusk-Setup.exe) |
+| **Blackwall** | A fast web browser. | [Blackwall-Setup.exe](https://redcrows.app/dl/Blackwall-Setup.exe) |
+| **Afterimage** | Edit your clips and your images in one app. | [Afterimage-Setup.exe](https://redcrows.app/dl/Afterimage-Setup.exe) |
+| **Relic** | Keeps your Downloads folder sorted by itself, and backs up your game saves and settings so nothing is lost. | [Relic-Setup.exe](https://redcrows.app/dl/Relic-Setup.exe) |
+| **Flatline** | Every app and game on your PC as a tile, sorted by drive and by type, uninstalled cleanly with its own uninstaller. | [Flatline-Setup.exe](https://redcrows.app/dl/Flatline-Setup.exe) |
 
-Each installs for your Windows user only (no admin needed). Sothis's top bar opens the other three once they're installed.
+All of them install for your Windows user only, so no admin is needed. Windows may show "Windows protected your PC" the first time, because the installers aren't code-signed: click **More info → Run anyway**.
 
-## Install
+## The apps
 
-Download **[Sothis-Setup.exe](https://github.com/Cloakedz/Sothis/releases/latest/download/Sothis-Setup.exe)** from the [latest release](https://github.com/Cloakedz/Sothis/releases/latest) and run it. Sothis installs for your Windows user only (no admin needed) and updates itself from this page.
-
-Windows may show "Windows protected your PC" the first time, because the installer isn't code-signed. Click **More info → Run anyway**.
+<table>
+<tr>
+<td width="120" align="center"><img src=".github/redcrow/dusk.png" width="88" alt="Dusk logo"></td>
+<td><h3>Dusk</h3>Your gaming command deck. Every game, ROM and modlist in one library, with music, ranked stats and your Discord call up top.<br><br><a href="https://redcrows.app/dl/Dusk-Setup.exe"><b>⬇ Download Dusk</b></a> &nbsp;·&nbsp; version 2.2.0</td>
+</tr>
+<tr>
+<td width="120" align="center"><img src=".github/redcrow/blackwall.png" width="88" alt="Blackwall logo"></td>
+<td><h3>Blackwall</h3>A fast web browser. Ads and trackers are blocked before they load, and streaming sites play like they should.<br><br><a href="https://redcrows.app/dl/Blackwall-Setup.exe"><b>⬇ Download Blackwall</b></a> &nbsp;·&nbsp; version 1.6.3</td>
+</tr>
+<tr>
+<td width="120" align="center"><img src=".github/redcrow/afterimage.png" width="88" alt="Afterimage logo"></td>
+<td><h3>Afterimage</h3>Edit your clips and your images in one app. Video and Image tabs, instant replay on F10, a screen-record pill, one-click crops for TikTok and YouTube, Photoshop .psd files and a thumbnail maker.<br><br><a href="https://redcrows.app/dl/Afterimage-Setup.exe"><b>⬇ Download Afterimage</b></a> &nbsp;·&nbsp; version 2.0.0</td>
+</tr>
+<tr>
+<td width="120" align="center"><img src=".github/redcrow/relic.png" width="88" alt="Relic logo"></td>
+<td><h3>Relic</h3>Keeps your Downloads folder sorted by itself, and backs up your game saves and settings so nothing is lost.<br><br><a href="https://redcrows.app/dl/Relic-Setup.exe"><b>⬇ Download Relic</b></a> &nbsp;·&nbsp; version 2.0.0</td>
+</tr>
+<tr>
+<td width="120" align="center"><img src=".github/redcrow/flatline.png" width="88" alt="Flatline logo"></td>
+<td><h3>Flatline</h3>Every app and game on your PC as a tile, sorted by drive and by type, uninstalled cleanly with its own uninstaller. Plus one switch for each thing that starts with Windows.<br><br><a href="https://redcrows.app/dl/Flatline-Setup.exe"><b>⬇ Download Flatline</b></a> &nbsp;·&nbsp; version 2.0.0</td>
+</tr>
+</table>
 
 ## Your data stays on your PC
 
-Settings, sign-ins, Discord app secret, notes, play stats and game saves are kept in `%APPDATA%\Sothis` on your own computer. Nothing personal is in this repository, and updates only replace the app files, never that folder. Secrets are encrypted with Windows' own per-user protection.
-
-Optional personal defaults can go in `%APPDATA%\Sothis\personal.json`:
-
-```json
-{
-  "dcServers": ["My server"],
-  "mcAddr": "myserver.example.com",
-  "discordClientId": "123456789012345678"
-}
-```
-
-## Retro games
-
-Sothis plays your own game files with [EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) (GPL-3.0, see `emu/LICENSE-EmulatorJS.txt`). No games are included. Game identification uses the [libretro database](https://github.com/libretro/libretro-database).
-
-Mic noise suppression uses an RNNoise model from [rnnoise-models](https://github.com/GregorR/rnnoise-models) (`noise-model.rnnn`).
+Settings, sign-ins, notes, play stats and game saves stay in your own `%APPDATA%` folder. Nothing personal is in this repository, and updates only replace the app files, never your settings. Secrets are encrypted with Windows' own per-user protection.
 
 ## Updates
 
-Sothis checks this repository a few times a day. When `package.json` has a newer version, it downloads the app files from here, swaps them in and shows **Update ready**. Settings and sign-ins are never touched.
+Dusk checks for updates a few times a day and keeps your other Redcrow apps up to date too. Your settings and sign-ins are never touched.
+
+## Credits
+
+- Retro games in Dusk play your own game files with [EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) (GPL-3.0, see `emu/LICENSE-EmulatorJS.txt`). No games are included. Game identification uses the [libretro database](https://github.com/libretro/libretro-database).
+- Mic noise suppression uses an RNNoise model from [rnnoise-models](https://github.com/GregorR/rnnoise-models) (`noise-model.rnnn`).
