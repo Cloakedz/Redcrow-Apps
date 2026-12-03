@@ -1,0 +1,90 @@
+{
+  "_howto": "This file is the only thing to edit when an app updates: bump its version and date, change its notes, and upload the new installer to the 'apps' storage bucket under the same file name. Add a new block to list a new app; set \"hidden\": true to take one off the site.",
+  "apps": [
+    {
+      "id": "sothis",
+      "name": "Dusk",
+      "blurb": "Your gaming command deck. Every game, ROM and modlist in one library, with music, ranked stats and your Discord call up top.",
+      "version": "2.2.0",
+      "date": "2026-11-30",
+      "file": "Dusk-Setup.exe",
+      "icon": "img/dusk.png",
+      "anim": "dusk",
+      "notes": [
+        "New name and logo: Dusk, with light shining down its moon",
+        "New console-style Home: one big launch banner, then Recent, Music and Stats",
+        "Rainbow Six Siege is found again after installing",
+        "Updates now come straight from this site"
+      ]
+    },
+    {
+      "id": "blackwall",
+      "name": "Blackwall",
+      "blurb": "A fast web browser. Ads and trackers are blocked before they load, and streaming sites play like they should.",
+      "version": "1.6.3",
+      "date": "2026-11-29",
+      "file": "Blackwall-Setup.exe",
+      "icon": "img/blackwall.png",
+      "anim": "bw",
+      "notes": [
+        "Newer engine, so more sites work",
+        "Protected video players (Crunchyroll, Prime Video and others) play again",
+        "New icon"
+      ]
+    },
+    {
+      "id": "afterimage",
+      "name": "Afterimage",
+      "blurb": "Edit your clips and your images in one app. Video and Image tabs, instant replay on F10, a screen-record pill, one-click crops for TikTok and YouTube, Photoshop .psd files and a thumbnail maker.",
+      "version": "2.0.0",
+      "date": "2026-11-26",
+      "file": "Afterimage-Setup.exe",
+      "icon": "img/afterimage.png",
+      "anim": "ai",
+      "notes": [
+        "Braindance is now part of Afterimage: switch between Video and Image at the top",
+        "Instant replay runs in the background; F10 saves the clip",
+        "Make YouTube and TikTok thumbnails straight from your clips"
+      ]
+    },
+    {
+      "id": "relic",
+      "name": "Relic",
+      "blurb": "Keeps your Downloads folder sorted by itself, and backs up your game saves and settings so nothing is lost.",
+      "version": "2.0.0",
+      "date": "2026-11-29",
+      "file": "Relic-Setup.exe",
+      "icon": "img/relic.png",
+      "anim": "plain",
+      "notes": [
+        "Rebuilt from the ground up",
+        "Snapshots of your saves you can roll back to"
+      ]
+    },
+    {
+      "id": "flatline",
+      "name": "Flatline",
+      "blurb": "Every app and game on your PC as a tile, sorted by drive and by type, uninstalled cleanly with its own uninstaller. Plus one switch for each thing that starts with Windows.",
+      "version": "2.0.0",
+      "date": "2026-11-29",
+      "file": "Flatline-Setup.exe",
+      "icon": "img/flatline.png",
+      "anim": "plain",
+      "notes": [
+        "Rebuilt from the ground up",
+        "Drive tabs show how much space each drive has left",
+        "A start-up page to stop apps launching when you sign in"
+      ]
+    },
+    {
+      "id": "braindance",
+      "name": "Braindance",
+      "blurb": "Clip and edit your games.",
+      "version": "1.2.0",
+      "file": "Braindance-Setup.exe",
+      "icon": "img/braindance.png",
+      "anim": "bd",
+      "hidden": true
+    }
+  ]
+}
