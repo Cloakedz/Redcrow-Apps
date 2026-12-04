@@ -1,36 +1,38 @@
-# Puts new app installers on redcrows.app. Make a GitHub release with the *-Setup.exe files attached;
-# this copies each one over the file of the same name in the redcrow-apps bucket (wherever it already lives,
-# e.g. dl/Dusk-Setup.exe), then copies the release's apps.json (if attached) over the live apps.json so the apps see the new versions.
+# Puts new app installers on redcrows.app. Push a branch called "installers" holding upload/ with the
+# *-Setup.exe files (split into .part-aa, .part-ab… pieces when over GitHub's 100 MB limit) and, optionally, apps.json.
+# Each installer replaces the file of the same name in the redcrow-apps bucket (wherever it already lives, e.g.
+# dl/Dusk-Setup.exe); apps.json goes up last, so the apps only see a new version once its installer is there.
+# The branch is deleted afterwards.
 name: Upload installers to Cloudflare
 on:
-  release:
-    types: [published]
-  workflow_dispatch:
-    inputs:
-      tag:
-        description: "Release tag to upload"
-        required: true
+  push:
+    branches: [installers]
+permissions:
+  contents: write
 jobs:
   upload:
     runs-on: ubuntu-latest
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      GH_TOKEN: ${{ github.token }}
-      TAG: ${{ github.event.release.tag_name || inputs.tag }}
     steps:
       - uses: actions/checkout@v4
-      - name: Download the release files
-        run: mkdir rel && gh release download "$TAG" -D rel -p "*-Setup.exe" -p apps.json && ls -la rel
+      - name: Join the pieces
+        run: |
+          mkdir rel
+          for n in $(ls upload | sed -E 's/\.part-[a-z]+$//' | sort -u); do cat $(ls -d upload/"$n"* | sort) > "rel/$n"; done
+          ls -la rel; sha256sum rel/* ; cat upload/SHA256SUMS 2>/dev/null || true
+          [ -f upload/SHA256SUMS ] && (cd rel && sha256sum -c ../upload/SHA256SUMS)
       - name: Find where each file lives in the bucket
         run: |
           keys=""; cursor=""
           while :; do
             r=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
               "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets/redcrow-apps/objects?per_page=1000${cursor:+&cursor=$cursor}")
-            echo "$r" | jq -e .success >/dev/null || { echo "$r"; exit 1; }
+            echo "$r" | jq -e .success >/dev/null || { echo "$r" | head -c 600; exit 1; }
             keys="$keys"$'\n'"$(echo "$r" | jq -r '.result[].key')"
-            cursor=$(echo "$r" | jq -r '.result_info.cursor // empty'); [ "$(echo "$r" | jq -r '.result_info.is_truncated')" = "true" ] || break
+            [ "$(echo "$r" | jq -r '.result_info.is_truncated')" = "true" ] || break
+            cursor=$(echo "$r" | jq -r '.result_info.cursor')
           done
           echo "$keys" | grep -v '^$' | grep -iE 'setup\.exe$|apps\.json$' | tee keys.txt
       - name: Upload
@@ -41,4 +43,9 @@ jobs:
             [ -z "$ks" ] && ks="dl/$n" && echo "::warning::$n was not in the bucket yet, putting it at dl/$n"
             for k in $ks; do echo "uploading $n -> $k"; wrangler r2 object put "redcrow-apps/$k" --file "$f" --content-type application/octet-stream --remote; done
           done
-          [ -f rel/apps.json ] && for k in $(grep -E '(^|/)apps\.json$' keys.txt); do echo "apps.json -> $k"; wrangler r2 object put "redcrow-apps/$k" --file rel/apps.json --content-type application/json --remote; done
+          if [ -f rel/apps.json ]; then
+            for k in $(grep -E '(^|/)apps\.json$' keys.txt); do echo "apps.json -> $k"; wrangler r2 object put "redcrow-apps/$k" --file rel/apps.json --content-type application/json --remote; done
+          fi
+      - name: Delete the installers branch
+        if: success()
+        run: git push origin --delete installers
