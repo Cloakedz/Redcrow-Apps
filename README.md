@@ -29,7 +29,7 @@ All of them install for your Windows user only, so no admin is needed. Windows m
 <td><h3>Dusk</h3>Your gaming command deck. Every game, ROM and modlist in one library, with music, ranked stats and your Discord call up top.<br><br><a href="https://redcrows.app/dl/Dusk-Setup.exe"><b>⬇ Download Dusk</b></a> &nbsp;·&nbsp; version 2.2.0</td>
 </tr>
 <tr>
-<td width="120" align="center"><img src=".github/redcrow/blackwall.png?v=2" width="88" alt="Blackwall logo"></td>
+<td width="120" align="center"><img src=".github/redcrow/blackwall.png?v=3" width="88" alt="Blackwall logo"></td>
 <td><h3>Blackwall</h3>A fast web browser. Ads and trackers are blocked before they load, and streaming sites play like they should.<br><br><a href="https://redcrows.app/dl/Blackwall-Setup.exe"><b>⬇ Download Blackwall</b></a> &nbsp;·&nbsp; version 1.6.3</td>
 </tr>
 <tr>
@@ -37,7 +37,7 @@ All of them install for your Windows user only, so no admin is needed. Windows m
 <td><h3>Afterimage</h3>Edit your clips and your images in one app. Video and Image tabs, instant replay on F10, a screen-record pill, one-click crops for TikTok and YouTube, Photoshop .psd files and a thumbnail maker.<br><br><a href="https://redcrows.app/dl/Afterimage-Setup.exe"><b>⬇ Download Afterimage</b></a> &nbsp;·&nbsp; version 2.0.0</td>
 </tr>
 <tr>
-<td width="120" align="center"><img src=".github/redcrow/relic.png?v=3" width="88" alt="Relic logo"></td>
+<td width="120" align="center"><img src=".github/redcrow/relic.png?v=4" width="88" alt="Relic logo"></td>
 <td><h3>Relic</h3>Keeps your Downloads folder sorted by itself, and backs up your game saves and settings so nothing is lost.<br><br><a href="https://redcrows.app/dl/Relic-Setup.exe"><b>⬇ Download Relic</b></a> &nbsp;·&nbsp; version 2.0.0</td>
 </tr>
 <tr>
