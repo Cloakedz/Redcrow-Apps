@@ -14,8 +14,8 @@
   if (crowImg.complete && !crowImg.naturalWidth) noCrow();
 
   function art(a) {
-    // Dec 3 2026: Relic and Flatline show their new icons (the update list still names their old drawn animations)
-    if (a.anim === "relic" || a.anim === "fl") a = Object.assign({}, a, { anim: "plain" });
+    // Dec 4 2026: no logo animations: every app shows its icon as a plain picture
+    a = Object.assign({}, a, { anim: "plain" });
     const box = el("div", "art a-" + (a.anim || "plain"));
     const img = () => { const i = el("img"); i.src = a.icon + "?v=" + V; i.alt = a.name + " logo"; i.loading = "lazy"; return i; };
     if (a.anim === "relic") {

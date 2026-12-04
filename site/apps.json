@@ -9,7 +9,7 @@
       "date": "2026-12-04",
       "file": "Dusk-Setup.exe",
       "icon": "img/dusk.png",
-      "anim": "dusk",
+      "anim": "plain",
       "notes": [
         "New icon and logo",
         "Opens straight away: no splash screen",
@@ -25,7 +25,7 @@
       "date": "2026-12-04",
       "file": "Blackwall-Setup.exe",
       "icon": "img/blackwall.png",
-      "anim": "bw",
+      "anim": "plain",
       "notes": [
         "New B icon and logo",
         "Opens straight away: no boot screen"
@@ -39,7 +39,7 @@
       "date": "2026-12-04",
       "file": "Afterimage-Setup.exe",
       "icon": "img/afterimage.png",
-      "anim": "ai",
+      "anim": "plain",
       "notes": [
         "Clips are sorted by game: Replays, Highlights, Laughs and Sessions in each game's folder",
         "Filter the library by game and type",
@@ -81,7 +81,7 @@
       "version": "1.2.0",
       "file": "Braindance-Setup.exe",
       "icon": "img/braindance.png",
-      "anim": "bd",
+      "anim": "plain",
       "hidden": true
     }
   ]
