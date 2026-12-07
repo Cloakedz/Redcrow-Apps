@@ -13,7 +13,7 @@ a { color: inherit; }
 /* ---------- top: the crow, centred ---------- */
 .top { display: flex; flex-direction: column; align-items: center; gap: 22px; padding: 48px 16px 18px; background: radial-gradient(ellipse 60% 70% at 50% 0%, rgba(227,25,47,.14), transparent 70%); }
 .crow { position: relative; display: inline-block; text-decoration: none; }
-.crow img { width: min(280px, 64vw); display: block; animation: crowGlow 5s ease-in-out infinite; }
+.crow img { width: min(280px, 64vw); display: block; }   /* the raven glows by itself: no extra glow on top */
 .crow-fallback { display: none; font: 72px/1 "Pirata One", serif; letter-spacing: .04em; color: #0a0a0c; -webkit-text-stroke: 1px rgba(255,74,92,.7); text-shadow: 0 0 14px var(--glow), 0 0 40px rgba(227,25,47,.35); }
 .crow.noimg img { display: none; }
 .crow.noimg .crow-fallback { display: block; animation: crowGlow 5s ease-in-out infinite; }
