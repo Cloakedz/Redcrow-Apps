@@ -37,7 +37,7 @@ All of them install for your Windows user only, so no admin is needed. Windows m
 <td><h3>Afterimage</h3>Edit your clips and your images in one app. Video and Image tabs, instant replay on F10, a screen-record pill, one-click crops for TikTok and YouTube, Photoshop .psd files and a thumbnail maker.<br><br><a href="https://redcrows.app/dl/Afterimage-Setup.exe"><b>⬇ Download Afterimage</b></a> &nbsp;·&nbsp; version 2.0.0</td>
 </tr>
 <tr>
-<td width="120" align="center"><img src=".github/redcrow/relic.png?v=6" width="88" alt="Relic logo"></td>
+<td width="120" align="center"><img src=".github/redcrow/relic.png?v=7" width="88" alt="Relic logo"></td>
 <td><h3>Relic</h3>Keeps your Downloads folder sorted by itself, and backs up your game saves and settings so nothing is lost.<br><br><a href="https://redcrows.app/dl/Relic-Setup.exe"><b>⬇ Download Relic</b></a> &nbsp;·&nbsp; version 2.0.0</td>
 </tr>
 <tr>
