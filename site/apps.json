@@ -1,88 +1,88 @@
 {
-  "_howto": "This file is the only thing to edit when an app updates: bump its version and date, change its notes, and upload the new installer to the 'apps' storage bucket under the same file name. Add a new block to list a new app; set \"hidden\": true to take one off the site.",
-  "apps": [
-    {
-      "id": "sothis",
-      "name": "Dusk",
-      "blurb": "Your gaming command deck. Every game, ROM and modlist in one library, with music, ranked stats and your Discord call up top.",
-      "version": "2.4.0",
-      "date": "2026-12-04",
-      "file": "Dusk-Setup.exe",
-      "icon": "img/dusk.png",
-      "anim": "plain",
-      "notes": [
-        "New icon and logo",
-        "Opens straight away: no splash screen",
-        "No more \"Playing DUSK\" on Discord: the app now runs as Dusk App",
-        "Taskbar and Updates icons fixed"
-      ]
-    },
-    {
-      "id": "blackwall",
-      "name": "Blackwall",
-      "blurb": "A fast web browser. Ads and trackers are blocked before they load, and streaming sites play like they should.",
-      "version": "1.6.5",
-      "date": "2026-12-04",
-      "file": "Blackwall-Setup.exe",
-      "icon": "img/blackwall.png",
-      "anim": "plain",
-      "notes": [
-        "New B icon and logo",
-        "Opens straight away: no boot screen"
-      ]
-    },
-    {
-      "id": "afterimage",
-      "name": "Afterimage",
-      "blurb": "Edit your clips and your images in one app. Video and Image tabs, instant replay on F10, a screen-record pill, one-click crops for TikTok and YouTube, Photoshop .psd files and a thumbnail maker.",
-      "version": "2.1.0",
-      "date": "2026-12-04",
-      "file": "Afterimage-Setup.exe",
-      "icon": "img/afterimage.png",
-      "anim": "plain",
-      "notes": [
-        "Clips are sorted by game: Replays, Highlights, Laughs and Sessions in each game's folder",
-        "Filter the library by game and type",
-        "New icon; opens straight away"
-      ]
-    },
-    {
-      "id": "relic",
-      "name": "Relic",
-      "blurb": "Keeps your Downloads folder sorted by itself, and backs up your game saves and settings so nothing is lost.",
-      "version": "2.1.0",
-      "date": "2026-12-04",
-      "file": "Relic-Setup.exe",
-      "icon": "img/relic.png",
-      "anim": "plain",
-      "notes": [
-        "New R icon",
-        "Opens straight away: no splash screen"
-      ]
-    },
-    {
-      "id": "flatline",
-      "name": "Flatline",
-      "blurb": "Every app and game on your PC as a tile, sorted by drive and by type, uninstalled cleanly with its own uninstaller. Plus one switch for each thing that starts with Windows.",
-      "version": "2.1.0",
-      "date": "2026-12-04",
-      "file": "Flatline-Setup.exe",
-      "icon": "img/flatline.png",
-      "anim": "plain",
-      "notes": [
-        "New icon",
-        "Opens straight away: no splash screen"
-      ]
-    },
-    {
-      "id": "braindance",
-      "name": "Braindance",
-      "blurb": "Clip and edit your games.",
-      "version": "1.2.0",
-      "file": "Braindance-Setup.exe",
-      "icon": "img/braindance.png",
-      "anim": "plain",
-      "hidden": true
-    }
-  ]
+ "_howto": "This file is the only thing to edit when an app updates: bump its version and date, change its notes, and upload the new installer to the 'apps' storage bucket under the same file name. Add a new block to list a new app; set \"hidden\": true to take one off the site.",
+ "apps": [
+  {
+   "id": "sothis",
+   "name": "Dusk",
+   "blurb": "Your gaming command deck. Every game, ROM and modlist in one library, with music, ranked stats and your Discord call up top.",
+   "version": "2.5.0",
+   "date": "2026-12-08",
+   "file": "Dusk-Setup.exe",
+   "icon": "img/dusk.png",
+   "anim": "plain",
+   "notes": [
+    "New glowing icon, and the app tiles show everyone's new icons",
+    "RGB panel: set your PC's lights from Dusk (works with OpenRGB)",
+    "Zelda (through Longshot) launches from Recent games"
+   ]
+  },
+  {
+   "id": "blackwall",
+   "name": "Blackwall",
+   "blurb": "A fast web browser. Ads and trackers are blocked before they load, and streaming sites play like they should.",
+   "version": "1.6.7",
+   "date": "2026-12-08",
+   "file": "Blackwall-Setup.exe",
+   "icon": "img/blackwall.png",
+   "anim": "plain",
+   "notes": [
+    "New glowing B icon",
+    "Crunchyroll plays again",
+    "Less buffering on Twitch during ad breaks"
+   ]
+  },
+  {
+   "id": "afterimage",
+   "name": "Afterimage",
+   "blurb": "Edit your clips and your images in one app. Video and Image tabs, instant replay on F10, a screen-record pill, one-click crops for TikTok and YouTube, Photoshop .psd files and a thumbnail maker.",
+   "version": "2.4.0",
+   "date": "2026-12-08",
+   "file": "Afterimage-Setup.exe",
+   "icon": "img/afterimage.png",
+   "anim": "plain",
+   "notes": [
+    "Projects: every edit saves itself to its own folder in Videos\\Afterimage\\Projects, and Afterimage opens on a fresh editor",
+    "Settings button (top right) for clips and recording",
+    "Records full-screen games straight from the game (Rainbow Six Siege)",
+    "Save and record keys work inside games",
+    "New glowing A icon; laugh clips removed"
+   ]
+  },
+  {
+   "id": "relic",
+   "name": "Relic",
+   "blurb": "Keeps your Downloads folder sorted by itself, and backs up your game saves and settings so nothing is lost.",
+   "version": "2.1.1",
+   "date": "2026-12-08",
+   "file": "Relic-Setup.exe",
+   "icon": "img/relic.png",
+   "anim": "plain",
+   "notes": [
+    "New glowing R icon"
+   ]
+  },
+  {
+   "id": "flatline",
+   "name": "Flatline",
+   "blurb": "Every app and game on your PC as a tile, sorted by drive and by type, uninstalled cleanly with its own uninstaller. Plus one switch for each thing that starts with Windows.",
+   "version": "2.1.1",
+   "date": "2026-12-08",
+   "file": "Flatline-Setup.exe",
+   "icon": "img/flatline.png",
+   "anim": "plain",
+   "notes": [
+    "New glowing icon"
+   ]
+  },
+  {
+   "id": "braindance",
+   "name": "Braindance",
+   "blurb": "Clip and edit your games.",
+   "version": "1.2.0",
+   "file": "Braindance-Setup.exe",
+   "icon": "img/braindance.png",
+   "anim": "plain",
+   "hidden": true
+  }
+ ]
 }
