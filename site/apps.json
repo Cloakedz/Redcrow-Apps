@@ -5,47 +5,43 @@
    "id": "sothis",
    "name": "Dusk",
    "blurb": "Your gaming command deck. Every game, ROM and modlist in one library, with music, ranked stats and your Discord call up top.",
-   "version": "2.5.0",
-   "date": "2026-12-08",
+   "version": "2.5.1",
+   "date": "2026-12-10",
    "file": "Dusk-Setup.exe",
    "icon": "img/dusk.png",
    "anim": "plain",
    "notes": [
-    "New glowing icon, and the app tiles show everyone's new icons",
-    "RGB panel: set your PC's lights from Dusk (works with OpenRGB)",
-    "Zelda (through Longshot) launches from Recent games"
+    "Opens with Windows when your PC starts",
+    "Zelda (through Longshot) shows under Last played, even when you start it outside Dusk"
    ]
   },
   {
    "id": "blackwall",
    "name": "Blackwall",
    "blurb": "A fast web browser. Ads and trackers are blocked before they load, and streaming sites play like they should.",
-   "version": "1.6.7",
-   "date": "2026-12-08",
+   "version": "1.7.0",
+   "date": "2026-12-10",
    "file": "Blackwall-Setup.exe",
    "icon": "img/blackwall.png",
    "anim": "plain",
    "notes": [
-    "New glowing B icon",
-    "Crunchyroll plays again",
-    "Less buffering on Twitch during ad breaks"
+    "Chrome extensions: add any extension from the Chrome Web Store with its \"Add to Chrome\" button",
+    "Extension buttons and pop-ups next to the address bar; Menu → Extensions to see or remove them"
    ]
   },
   {
    "id": "afterimage",
    "name": "Afterimage",
    "blurb": "Edit your clips and your images in one app. Video and Image tabs, instant replay on F10, a screen-record pill, one-click crops for TikTok and YouTube, Photoshop .psd files and a thumbnail maker.",
-   "version": "2.4.0",
-   "date": "2026-12-08",
+   "version": "2.4.1",
+   "date": "2026-12-10",
    "file": "Afterimage-Setup.exe",
    "icon": "img/afterimage.png",
    "anim": "plain",
    "notes": [
-    "Projects: every edit saves itself to its own folder in Videos\\Afterimage\\Projects, and Afterimage opens on a fresh editor",
-    "Settings button (top right) for clips and recording",
-    "Records full-screen games straight from the game (Rainbow Six Siege)",
-    "Save and record keys work inside games",
-    "New glowing A icon; laugh clips removed"
+    "Clip sound stays in sync again (the AMD encoder is used instead of falling back to the CPU)",
+    "Full-screen Siege recording finds the game window more reliably",
+    "Auto-clips read the kill feed straight from the game"
    ]
   },
   {
@@ -65,13 +61,14 @@
    "id": "flatline",
    "name": "Flatline",
    "blurb": "Every app and game on your PC as a tile, sorted by drive and by type, uninstalled cleanly with its own uninstaller. Plus one switch for each thing that starts with Windows.",
-   "version": "2.1.1",
-   "date": "2026-12-08",
+   "version": "2.1.2",
+   "date": "2026-12-10",
    "file": "Flatline-Setup.exe",
    "icon": "img/flatline.png",
    "anim": "plain",
    "notes": [
-    "New glowing icon"
+    "Lives in the tray: closing the window keeps it running",
+    "Starts quietly with Windows (switch it off from the tray menu)"
    ]
   },
   {
