@@ -58,20 +58,6 @@
    ]
   },
   {
-   "id": "flatline",
-   "name": "Flatline",
-   "blurb": "Every app and game on your PC as a tile, sorted by drive and by type, uninstalled cleanly with its own uninstaller. Plus one switch for each thing that starts with Windows.",
-   "version": "2.1.3",
-   "date": "2026-12-10",
-   "file": "Flatline-Setup.exe",
-   "icon": "img/flatline.png",
-   "anim": "plain",
-   "notes": [
-    "New pulse icon",
-    "Lives in the tray and starts quietly with Windows"
-   ]
-  },
-  {
    "id": "nyx",
    "name": "Nyx",
    "blurb": "Instant replay that works with anti-cheat games and in fullscreen. It sets up OBS with the best settings for your PC, then saves the last minute whenever you press your clip key.",
