@@ -47,7 +47,7 @@ All of them install for your Windows user only, so no admin is needed. Windows m
 </tr>
 <tr>
 <td width="120" align="center"><img src=".github/redcrow/nyx.png?v=9" width="88" alt="Nyx logo"></td>
-<td><h3>Nyx</h3>Instant replay that works with anti-cheat games and in fullscreen. Installs OBS for you, sets it up with the best settings for your PC, and saves the last minute whenever you press your clip key. Clips are named after the game, with a live preview of what's being recorded.<br><br><a href="https://redcrows.app/dl/Nyx-Setup.exe"><b>⬇ Download Nyx</b></a> &nbsp;·&nbsp; version 1.0.5</td>
+<td><h3>Nyx</h3>Instant replay that works with anti-cheat games and in fullscreen. Installs OBS for you, sets it up with the best settings for your PC, and saves the last minute whenever you press your clip key. Clips are named after the game, with a live preview of what's being recorded.<br><br><a href="https://redcrows.app/dl/Nyx-Setup.exe"><b>⬇ Download Nyx</b></a> &nbsp;·&nbsp; version 1.0.6</td>
 </tr>
 </table>
 

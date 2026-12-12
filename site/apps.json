@@ -75,15 +75,15 @@
    "id": "nyx",
    "name": "Nyx",
    "blurb": "Instant replay that works with anti-cheat games and in fullscreen. It sets up OBS with the best settings for your PC, then saves the last minute whenever you press your clip key.",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "date": "2026-12-12",
    "file": "Nyx-Setup.exe",
    "icon": "img/nyx.png",
    "anim": "plain",
    "notes": [
+    "Screen pill now shows when OBS is connected",
     "Screen pill: a small switcher at the bottom left of your main monitor to pick which screen or window gets recorded (it never shows up in your clips)",
-    "Pick any screen, or just one window, from the menu above the preview",
-    "Installs OBS for you and picks the best settings for your PC; OBS never hooks into your games"
+    "Pick any screen, or just one window, from the menu above the preview"
    ]
   },
   {
