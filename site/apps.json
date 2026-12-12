@@ -72,6 +72,21 @@
    ]
   },
   {
+   "id": "nyx",
+   "name": "Nyx",
+   "blurb": "Instant replay that works with anti-cheat games and in fullscreen. It sets up OBS with the best settings for your PC, then saves the last minute whenever you press your clip key.",
+   "version": "1.0.3",
+   "date": "2026-12-12",
+   "file": "Nyx-Setup.exe",
+   "icon": "img/nyx.png",
+   "anim": "plain",
+   "notes": [
+    "Installs OBS for you and picks the best settings for your graphics card, CPU and monitor",
+    "Uses screen capture, so OBS never hooks into your games",
+    "Clips saved as Game\\Game N.mp4, with a live preview of what's being recorded"
+   ]
+  },
+  {
    "id": "braindance",
    "name": "Braindance",
    "blurb": "Clip and edit your games.",
